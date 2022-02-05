@@ -8,3 +8,6 @@
 * [CascadeurのモーションをUnityに持ってくる](https://qiita.com/treck_treck/items/a28d78fb9ccff6b75c6a)
   * シーンごとエクスポート
   * アニメーションファイルを選択しEditを押す
+
+* [Obi Softbody](https://assetstore.unity.com/packages/tools/physics/obi-softbody-130029)
+  * むにむに物理に有望そう
