@@ -1,3 +1,10 @@
 雑多なメモ書き
 
-[Sceneで見えている位置をカメラにコピーする。Windowsでは Ctrl+SHIFT+F](https://twitter.com/ohbashunsuke/status/1489735524713570307)
+* [Sceneで見えている位置をカメラにコピーする](https://twitter.com/ohbashunsuke/status/1489735524713570307)
+  * Windowsでは Ctrl+SHIFT+F
+
+* [モデルにデカールを張る](https://esprog.hatenablog.com/entry/2016/05/08/212355)
+
+* [CascadeurのモーションをUnityに持ってくる](https://qiita.com/treck_treck/items/a28d78fb9ccff6b75c6a)
+  * シーンごとエクスポート
+  * アニメーションファイルを選択しEditを押す
