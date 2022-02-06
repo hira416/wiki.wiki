@@ -4,6 +4,7 @@
   * Windowsでは Ctrl+SHIFT+F
 
 * [モデルにデカールを張る](https://esprog.hatenablog.com/entry/2016/05/08/212355)
+  * 端の衝突判定の工夫が必要そう
 
 * [CascadeurのモーションをUnityに持ってくる](https://qiita.com/treck_treck/items/a28d78fb9ccff6b75c6a)
   * シーンごとエクスポート
