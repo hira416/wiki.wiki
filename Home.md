@@ -15,3 +15,5 @@
 
 * [Obi Softbody](https://assetstore.unity.com/packages/tools/physics/obi-softbody-130029)
   * むにむに物理に有望そう
+
+* [PuppetMasterのモデル設定](https://www.asset-sale.net/entry/PuppetMaster_1)
