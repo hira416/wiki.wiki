@@ -17,3 +17,5 @@
   * むにむに物理に有望そう
 
 * [PuppetMasterのモデル設定](https://www.asset-sale.net/entry/PuppetMaster_1)
+  * Support translation animation のチェックを入れないとラグドールが安定しなかった
+  * ![image](https://user-images.githubusercontent.com/12672409/153475457-34b38a2c-f924-4b6e-bee3-35557b420ff7.png)
