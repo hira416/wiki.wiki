@@ -1,5 +1,8 @@
 雑多なメモ書き
 
+* [【Unity】MVP行列による座標変換の概念と用語の整理](https://light11.hatenadiary.com/entry/2019/01/27/160541)
+  * すぐ忘れるので時々見たい
+
 * [Sceneで見えている位置をカメラにコピーする](https://twitter.com/ohbashunsuke/status/1489735524713570307)
   * Windowsでは Ctrl+SHIFT+F
 
